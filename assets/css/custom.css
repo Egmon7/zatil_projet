@@ -1,0 +1,121 @@
+.sidebar-brand-text {
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #111c2d;
+  max-width: 170px;
+  display: block;
+}
+
+.sidebar-link .hide-menu {
+  white-space: normal;
+  line-height: 1.35;
+  font-size: 0.88rem;
+}
+
+.sidebar-link {
+  align-items: flex-start !important;
+  padding-top: 0.65rem !important;
+  padding-bottom: 0.65rem !important;
+}
+
+.sidebar-link iconify-icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Suppression de l'espace vide laissé par l'ancien header */
+.app-header {
+  display: none !important;
+}
+
+#main-wrapper[data-layout=vertical][data-sidebar-position=fixed] .left-sidebar {
+  top: 0 !important;
+}
+
+.body-wrapper .container-fluid {
+  padding-top: 4.25rem !important;
+}
+
+@media (max-width: 1199.98px) {
+  .body-wrapper .container-fluid {
+    padding-top: 4.75rem !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+}
+
+/* Bouton menu mobile compact */
+.mobile-menu-btn {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 1050;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  background: #0085db;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  font-size: 1.25rem;
+  padding: 0;
+}
+
+.mobile-menu-btn:hover,
+.mobile-menu-btn:focus {
+  background: #006bb0;
+  color: #fff;
+}
+
+@media (min-width: 1200px) {
+  .mobile-menu-btn {
+    display: none !important;
+  }
+}
+
+/* Pages connexion / inscription */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f5f9;
+  padding: 1.5rem;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 18px;
+  border: none;
+}
+
+/* Bouton déconnexion */
+.logout-btn {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 1050;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  background: #fff;
+  color: #fb977d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  font-size: 1.25rem;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.logout-btn:hover {
+  background: #ffede9;
+  color: #e86b4a;
+}
